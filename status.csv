@@ -42,3 +42,4 @@ timestamp_utc,url,ok,status_or_error,latency_ms
 2026-12-25 04:04:28 AM IST,https://www.youtube.com,True,200,102
 2026-12-25 08:25:20 AM IST,https://www.youtube.com,True,200,111
 2026-12-25 03:28:23 PM IST,https://www.youtube.com,True,200,128
+2026-12-25 10:41:01 PM IST,https://www.youtube.com,True,200,165
