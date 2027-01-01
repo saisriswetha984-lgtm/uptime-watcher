@@ -67,3 +67,4 @@ timestamp_utc,url,ok,status_or_error,latency_ms
 2026-12-31 03:56:13 PM IST,https://www.youtube.com,True,200,205
 2026-12-31 11:31:52 PM IST,https://www.youtube.com,True,200,180
 2027-01-01 05:19:41 AM IST,https://www.youtube.com,True,200,158
+2027-01-01 11:17:53 AM IST,https://www.youtube.com,True,200,250
